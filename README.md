@@ -106,7 +106,7 @@ owner
 ```
 
 Example:  
-`"Jonas Schmedtmann"` → `"js"`
+`"Farooq Khan"` → `"fk"`
 
 #### Sorting Without Mutating Original Data
 
